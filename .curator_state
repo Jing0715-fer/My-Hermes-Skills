@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/Users/lijing/.hermes/logs/curator/20260615-113248",
+  "last_run_at": "2026-06-15T11:32:48.501167+00:00",
+  "last_run_duration_seconds": 450.127617,
+  "last_run_summary": "auto: no changes; llm: API call failed after 3 retries: Provider returned error",
+  "last_run_summary_shown_at": null,
+  "paused": false,
+  "run_count": 5
+}

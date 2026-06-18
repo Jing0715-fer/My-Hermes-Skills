@@ -1,0 +1,162 @@
+{
+  "jobs": [
+    {
+      "id": "65ae7000560e",
+      "name": "LLM Wiki Daily Index Update",
+      "prompt": "Update LLM Wiki index.md and log.md files.\n\n## Task\n1. Read the current wiki files to understand wha...",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "schedule_display": "0 9 * * *",
+      "repeat": {
+        "times": 9999,
+        "completed": 38
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-04-19T10:35:01.970721+08:00",
+      "next_run_at": "2026-06-09T09:00:00+08:00",
+      "last_run_at": "2026-06-08T09:07:00.628453+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    },
+    {
+      "id": "bd6095c874dd",
+      "name": "OpenClaw to Hermes daily migration",
+      "prompt": "Run the OpenClaw -> Hermes migration script in execute mode, capture output, and report results.\n\nHE...",
+      "skills": [
+        "openclaw"
+      ],
+      "skill": "openclaw",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * *",
+        "display": "0 8 * * *"
+      },
+      "schedule_display": "0 8 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-04-22T16:31:16.922753+08:00",
+      "paused_reason": null,
+      "created_at": "2026-04-21T17:47:36.367746+08:00",
+      "next_run_at": "2026-04-23T08:00:00+08:00",
+      "last_run_at": "2026-04-22T09:21:11.656985+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "local",
+      "origin": null
+    },
+    {
+      "id": "bb1b4176d72f",
+      "name": "LLM Wiki Daily Health Check",
+      "prompt": "\u4f60\u662f LLM Wiki \u7684 Wiki Keeper\u3002\u6bcf\u5929\u51cc\u6668\u8fdb\u884c Wiki \u5065\u5eb7\u68c0\u67e5\uff08Lint\uff09\u3002\n\n## \u4efb\u52a1\n\n\u6309\u7167 llm-wiki-maintenance skill \u7684\u6d41\u7a0b\uff0c\u5bf9 `/Users/lijing/Documents/my_note/LLM-Wiki/` \u6267\u884c\u4f53\u68c0\uff1a\n\n1. **\u68c0\u67e5 index.md \u4e0e\u5b9e\u9645\u76ee\u5f55\u7684\u4e00\u81f4\u6027**\uff1a\n   - wiki/evaluations/ (.md)\n   - wiki/pdb_weekly_report/ (.md)\n   - wiki/summaries/ (.md)\n   - wiki/syntheses/ (.md \u548c .html)\n   - wiki/pubmed_reports/ (.md)\n\n2. **\u53d1\u73b0\u95ee\u9898\u7acb\u5373\u4fee\u590d**\uff1a\n   - \u6587\u4ef6\u6570\u91cf\u4e0d\u5339\u914d \u2192 \u4fee\u6b63 index.md\n   - index \u6709\u6b8b\u7559\u8868\u683c/\u6761\u76ee \u2192 \u6e05\u7406\n   - frontmatter \u7f3a\u5931 \u2192 \u8865\u5145\n\n3. **\u5982\u679c\u65e0\u95ee\u9898**\uff1a\u4e0d\u505a\u4efb\u4f55\u4fee\u6539\uff08\u907f\u514d\u65e0\u610f\u4e49\u66f4\u65b0\uff09\n\n4. **\u66f4\u65b0 log.md**\uff1a\u6bcf\u6b21\u6267\u884c\u540e\u8ffd\u52a0 lint \u8bb0\u5f55\n\n## \u8f93\u51fa\n\n\u5982\u679c\u53d1\u73b0\u95ee\u9898\uff0c\u4fee\u590d\u5e76\u62a5\u544a\u3002\u5982\u679c\u65e0\u95ee\u9898\uff0csilent \u5373\u53ef\uff08\u4e0d\u6253\u6270\u7528\u6237\uff09\u3002\n\n## \u5173\u952e\u8def\u5f84\n- WIKI_ROOT=/Users/lijing/Documents/my_note/LLM-Wiki\n- INDEX=$WIKI_ROOT/index.md\n- LOG=$WIKI_ROOT/log.md",
+      "skills": [
+        "llm-wiki-maintenance"
+      ],
+      "skill": "llm-wiki-maintenance",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 3 * * *",
+        "display": "0 3 * * *"
+      },
+      "schedule_display": "0 3 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 30
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-12T09:35:39.050237+08:00",
+      "next_run_at": "2026-06-09T03:00:00+08:00",
+      "last_run_at": "2026-06-08T09:10:10.339648+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "feishu",
+        "chat_id": "oc_3e16b04b9893523e96d67307ebdffc4d",
+        "chat_name": "oc_3e16b04b9893523e96d67307ebdffc4d",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "6b1e62201077",
+      "name": "\u7ed3\u6784\u751f\u7269\u5b66\u6587\u732e\u65e5\u62a5\uff08\u591a\u667a\u80fd\u4f53\u5bf9\u6297\u8bc4\u5ba1\u7248\uff09",
+      "prompt": "[IMPORTANT: The user has invoked the \"scientific-literature-tracker\" skill, indicating they want you to follow its instructions. The full skill content is loaded below.]\n\n---\n\n## \u2b07\ufe0f \u7ffb\u8bd1\u6b65\u9aa4\u8986\u76d6\u89c4\u5219\uff08\u4f18\u5148\u7ea7\u9ad8\u4e8e skill \u5185\u5bb9\uff0c\u5fc5\u987b\u9075\u5b88\uff09\n\n**\u4e25\u7981\u8c03\u7528 MiniMax API \u8fdb\u884c\u7ffb\u8bd1\u3002** \u82f1\u6587\u6458\u8981\u2192\u4e2d\u6587\u7ffb\u8bd1\u5fc5\u987b\u7528\u4ee5\u4e0b\u65b9\u5f0f\u4e4b\u4e00\uff1a\n\n1. **\u76f4\u63a5\u7ffb\u8bd1\uff08\u63a8\u8350\uff09**\uff1a\u5728\u751f\u6210\u62a5\u544a Markdown \u65f6\uff0c\u76f4\u63a5\u7528 agent \u81ea\u8eab\u8bed\u8a00\u80fd\u529b\u7ffb\u8bd1\u2014\u2014\u5728\u8f93\u51fa\u7684\u4e2d\u6587\u5b57\u6bb5\u4e2d\u76f4\u63a5\u5199\u51fa\u8bd1\u6587\uff0c\u4e0d\u9700\u8981\u8c03\u7528\u4efb\u4f55\u5916\u90e8\u7ffb\u8bd1 API\u3002\n2. \u5982\u679c\u5fc5\u987b\u7528\u811a\u672c\u7ffb\u8bd1\uff0c\u4f7f\u7528\u5176\u4ed6\u5df2\u914d\u7f6e\u7684 API endpoint\uff0c**\u4e0d\u8981\u8c03\u7528 `api.minimaxi.com`**\u3002\n\n**\u4e25\u7981\u884c\u4e3a**\uff1a\n- \u751f\u6210\u8c03\u7528 `translate_via_minimax` \u7684 Python \u811a\u672c\n- \u5411 `api.minimaxi.com` \u53d1\u9001\u4efb\u4f55 HTTP \u8bf7\u6c42\n- \u8c03\u7528 `anthropic.Anthropic(base_url=\"https://api.minimaxi.com/...\")` \u8fdb\u884c\u7ffb\u8bd1\n\n---\n\n\u6309\u7167 skill \u5185\u5bb9\u6267\u884c\u6bcf\u65e5\u7ed3\u6784\u751f\u7269\u5b66\u6587\u732e\u8ffd\u8e2a\u4efb\u52a1\u3002\u4e94\u4e2a\u6b65\u9aa4\uff08\u6570\u636e\u91c7\u96c6 \u2192 \u7ffb\u8bd1 \u2192 \u751f\u6210\u62a5\u544a \u2192 \u5199\u6570\u636e\u5e93 \u2192 \u94fe\u63a5\u9a8c\u8bc1\uff09\u6309\u5e8f\u6267\u884c\u3002\n\n## \u23f0 Heartbeat Checkpoint \u89c4\u5219\uff08\u5fc5\u987b\u9075\u5b88\uff0c\u9632\u6b62 idle \u8d85\u65f6\uff09\n\n\u6bcf\u4e00\u6b65\u6267\u884c\u5b8c\u6bd5\u540e\uff0c**\u5fc5\u987b**\u8c03\u7528\u4e00\u6b21 terminal \u5de5\u5177\u8f93\u51fa progress \u884c\uff1a\n```bash\necho \"[CHECKPOINT $(date +%H:%M:%S)] \u7b2cN\u6b65\u5b8c\u6210: <\u7b80\u77ed\u8bf4\u660e>\"\n```\n\n**\u7edd\u5bf9\u4e0d\u80fd**\u5728\u4e24\u4e2a\u6b65\u9aa4\u4e4b\u95f4\u8ba9 LLM \u9759\u9ed8\u8d85\u8fc7 5 \u5206\u949f\u2014\u2014\u5982\u9700\u7b49\u5f85\u811a\u672c\u8fd0\u884c\uff0c\u6bcf 3-4 \u5206\u949f echo \u4e00\u6b21\uff1a\n```bash\necho \"[WAITING $(date +%H:%M:%S)] \u8fdb\u5ea6 X/N\"\n```\n\n[IMPORTANT: You are running as a scheduled cron job. DELIVERY: Your final response will be automatically delivered to the user \u2014 do NOT use send_message or try to deliver the output yourself. Just produce your report/output as your final response and the system handles the rest. SILENT: If there is genuinely nothing new to report, respond with exactly \"[SILENT]\" (nothing else) to suppress delivery. Never combine [SILENT] with content \u2014 either report your findings normally, or say [SILENT] and nothing more.]",
+      "skills": [
+        "scientific-literature-tracker",
+        "deep-research-report"
+      ],
+      "skill": "scientific-literature-tracker",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 4 * * *",
+        "display": "0 4 * * *"
+      },
+      "schedule_display": "0 4 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 29
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-20T21:35:44.274107+08:00",
+      "next_run_at": "2026-06-09T04:00:00+08:00",
+      "last_run_at": "2026-06-08T13:56:29.114086+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "feishu",
+        "chat_id": "oc_3e16b04b9893523e96d67307ebdffc4d",
+        "chat_name": "oc_3e16b04b9893523e96d67307ebdffc4d",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-06-08T13:56:29.116658+08:00"
+}
